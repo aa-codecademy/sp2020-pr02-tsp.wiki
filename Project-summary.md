@@ -1,0 +1,2 @@
+## Project architecture 
+For this project our team will use HTML, CSS and Javascript as programming languages together with the Angular framework. On Firebase will be the website's database and the idea is the website to be on one page with different views.
