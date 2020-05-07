@@ -30,9 +30,15 @@ By using the SMART goal acronym we will cover the goals and objectives we want t
 9. The user can delete its own account. 
 ### Companies
 1. This page is a list of all the companies users have written reviews about.
+2. The companies have the following elements: Name, picture, location, rating and industry.
 ### About us
+1. This page gives brief introduction of the team standing behind this application and what is its main goal.
 ### Contact
+1. The user can contact the Submarine team by sending a message.
+2. The "Send a message" frame contains the following required fields: Full Name, E-mail address and Message.
+3. The address, telephone number and e-mail address of the Submarine team are available too. 
 ### Terms of Service
+1. On this page can be found the rules that apply to every user and visitor.
 ### Admin-Panel
 
 
