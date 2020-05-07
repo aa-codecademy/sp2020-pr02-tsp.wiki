@@ -8,11 +8,15 @@ By using the SMART goal acronym we will cover the goals and objectives we want t
 
 ## Functional requirements ##
 ### Home 
-1. The website should have a homepage where all the company reviews will be shown.
-3. The website should rang the companies according to the reviews given by the users.
-6. Users should be able to create an account on the website.
-11. Users who write review about a company will be verified that they really work(ed) in that company.
-
+1. The user can choose and change the language he wants.
+2. The user can register with a new account.
+3. The user can login with and existing account.
+4. The user can see all of the reviews that he and other users posted too.
+5. The reviews posted by the users will contain Name, picture, posted date, description, rating.
+6. The user can see the Top 3 Reviewed companies.
+7. The top 3 reviewed companies will contain Name, Picture, Location and Rating.
+8. The user can see the Featured company.
+9. The Featured company will contain Name, industry, Address, telephone number and description.
 ### My Account
 8. The registered users need to be logged in before writing a review.
 ### Companies
