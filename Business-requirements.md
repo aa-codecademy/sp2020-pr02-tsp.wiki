@@ -1,9 +1,9 @@
 ## Goals 
 By using the SMART goal acronym we will cover the goals and objectives we want to achieve in a clear and understanding way while ensuring nothing is missed.
-+ SPECIFIC = A functional website where users will share their working experience for particular companies.
++ SPECIFIC = A functional application where users will share their working experience for particular companies.
 + MEASURABLE = We will measure our progress through regular monthly sprint reviews.
 + ACHIEVABLE = The commitment of our team members and on-time sprint tasks completion prove that we can achieve this goal.
-+ RELEVANT = With this website we will acquire many visitors who will become our users and that will lead to recognition and expansion.
++ RELEVANT = With this application we will acquire many visitors who will become our users and that will lead to recognition and expansion.
 + TIME-BOUND = We want to achieve this goal until the end of June.
 
 ## Functional requirements ##
@@ -17,13 +17,23 @@ By using the SMART goal acronym we will cover the goals and objectives we want t
 7. The top 3 reviewed companies will contain Name, Picture, Location and Rating.
 8. The user can see the Featured company.
 9. The Featured company will contain Name, industry, Address, telephone number and description.
+10. Each user with a registered account has the chance only once to downvote or upvote each posted review.
 ### My Account
-8. The registered users need to be logged in before writing a review.
+1. Only logged in user can open My account page.
+2. The My Account page will not be visible in the side bar menu for the user if he is not logged in.
+3. The user can write a review on this page by choosing a company, setting a rating and writing description.
+4. The review elements company, rating and description are required fields.
+5. The rating interval for a review is from 1 to 10.
+6. The user can connect with his LinkedIn account by sending verification request to the admin and waiting for an approval.
+7. The user can change the e-mail address that he created his account with.
+8. The user can change its password by writing the new one in the "New password" and "Confirm new password" fields.
+9. The user can delete its own account. 
 ### Companies
-### About
+1. This page is a list of all the companies users have written reviews about.
+### About us
 ### Contact
 ### Terms of Service
 ### Admin-Panel
-### Not Found-404
+
 
 
