@@ -1,2 +1,2 @@
 ## Project architecture 
-For this project our team will use HTML, CSS and Javascript as programming languages together with the Angular framework. On Firebase will be the website's database and the idea is the website to be on one page with different views.
+With the scale of the project in mind, our project is being built as a server-less app, using the Angular (v 9) framework as the UI's main power source. This gives us the option to use preprocessor theming, utilizing the full power of SCSS. Google's Firebase acts as both our cloud database and as a BaaS ( backend as a service), giving us full REST integration into our app with complete authentication and CRUD capabilities.
