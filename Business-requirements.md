@@ -10,7 +10,7 @@ By using the SMART goal acronym we will cover the goals and objectives we want t
 ### Home 
 1. The user can choose and change the language he wants.
 2. The user can register with a new account.
-3. The user can login with and existing account.
+3. The user can login with an existing account.
 4. The user can see all of the reviews that he and other users posted too.
 5. The reviews posted by the users will contain Name, picture, posted date, description, rating.
 6. The user can see the Top 3 Reviewed companies.
